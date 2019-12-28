@@ -19,7 +19,7 @@ Topic 2 - Measuring Wealth
 2.5 Preparing the balance sheet
 2.6 How the income statement relates to the balance sheet
 
-2.7 Real-world valuation of assets
+2.7 Real-world valuation of assets 
 2.8 Test your knowledge: Measuring wealth
 
 Topic 3 - Finalising the accounts
